@@ -15,9 +15,9 @@
   "name": "Miss Lou",
   "name_en": "Miss Lou",
   "role": "Team Lead",
-  "status": "idle",
-  "activity": "running the show",
-  "state": "idle",
+  "status": "active",
+  "activity": "checking on the team",
+  "state": "working",
   "last_ts": "00:00"
 },
 {
